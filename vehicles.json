@@ -25,7 +25,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/81/fc/f9/81fcf9c6591ed9ac13a23d49a120fe04bcc0db89.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3224965429",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825834208,
+    "distribution": {}
   },
   {
     "id": 1796825826683,
@@ -54,7 +56,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/9e/cd/b7/9ecdb7fae3373cb07838f485a22c75e57fd64ac6.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3324773111",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825826683,
+    "distribution": {}
   },
   {
     "id": 1796825820589,
@@ -83,7 +87,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/79/4e/3a/794e3a321c07f4dec54eabdf4d493056faf67107.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3301296589",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825820589,
+    "distribution": {}
   },
   {
     "id": 1796825814276,
@@ -112,7 +118,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/9f/54/28/9f5428dc74731498ad41bfac6faabdd35e99ba65.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3301297367",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825814276,
+    "distribution": {}
   },
   {
     "id": 1796825806136,
@@ -141,7 +149,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/gh/af/26/ghaf26bc9a374765009ffc7a97f47b38471655af.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3271629388",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825806136,
+    "distribution": {}
   },
   {
     "id": 1796825799377,
@@ -170,7 +180,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/dd/e1/fa/dde1facb8df87729dd5c9fbc7c12b3d5ba5300b7.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3243727603",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825799377,
+    "distribution": {}
   },
   {
     "id": 1796825790286,
@@ -199,7 +211,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/72/a9/54/72a954b5bb2be4b8a9a1fa20dfc0541c806bf9d9.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3186007778",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825790286,
+    "distribution": {}
   },
   {
     "id": 1796825783109,
@@ -229,7 +243,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/96/3f/bf/963fbf505014d8590ff6a4c563811cc23971cee4.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3291607703",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825783109,
+    "distribution": {}
   },
   {
     "id": 1796825777439,
@@ -259,7 +275,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/be/c9/65/bec965ba9799344bc98ba7270c89323791a1e356.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3283187469",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825777439,
+    "distribution": {}
   },
   {
     "id": 1796825771232,
@@ -289,7 +307,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/f9/4a/3c/f94a3c82fea25cf72e5e842d2ba1d487ee316d26.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3289669792",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825771232,
+    "distribution": {}
   },
   {
     "id": 1796825765280,
@@ -319,7 +339,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/00/fc/32/00fc32102eed1e578e7b9a4797aa747e955424e4.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3230336439",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825765280,
+    "distribution": {}
   },
   {
     "id": 1796825759550,
@@ -348,7 +370,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/0e/af/f9/0eaff9b39f915faa35b1ce7e80819d6097dc91ca.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3306625450",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825759550,
+    "distribution": {}
   },
   {
     "id": 1796825752706,
@@ -378,7 +402,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/a7/74/50/a77450dbd3b6a448decf12391430277c43603343.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3306630530",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825752706,
+    "distribution": {}
   },
   {
     "id": 1796825746207,
@@ -408,7 +434,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/ef/9a/e8/ef9ae812c2838a83ab52b675d5040a4d8a3d31fd.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3186000629",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825746207,
+    "distribution": {}
   },
   {
     "id": 1796825738848,
@@ -437,7 +465,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/c8/b8/74/c8b8741243de1069d219bd46226f17fdca9dc438.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3243729815",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825738848,
+    "distribution": {}
   },
   {
     "id": 1796825732450,
@@ -467,7 +497,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/7b/ec/46/7bec460980e87952573047fb48f6bdf5fb1e624b.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3274351426",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825732450,
+    "distribution": {}
   },
   {
     "id": 1796825725234,
@@ -495,7 +527,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/38/0a/1a/380a1a3a960b90c639f5d6dc3a1781aa98a74ca5.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3276702424",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825725234,
+    "distribution": {}
   },
   {
     "id": 1796825715566,
@@ -525,7 +559,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/2d/d2/5a/2dd25a98ff9dc10b2cc178a15aba44e8a280e0ac.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3289671960",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825715566,
+    "distribution": {}
   },
   {
     "id": 1796825706859,
@@ -555,7 +591,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/ef/89/88/ef898808afe01ad29e9985f3aaed15a4bf95b0c2.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3306633481",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825706859,
+    "distribution": {}
   },
   {
     "id": 1796825697919,
@@ -585,7 +623,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/11/a8/a2/11a8a299c77f51cd34ca349a82692bcae09963fb.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3317864265",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825697919,
+    "distribution": {}
   },
   {
     "id": 1796825688337,
@@ -615,7 +655,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/b2/22/5c/b2225c937a19d419eb3653aa54d1540779ad847c.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3289671178",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825688337,
+    "distribution": {}
   },
   {
     "id": 1796825677644,
@@ -646,7 +688,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/2b/03/1b/2b031b50b48e91ac8cb4dbd944986dbd75df5d05.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/utilitaires/3313789770",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825677644,
+    "distribution": {}
   },
   {
     "id": 1796825668400,
@@ -676,7 +720,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/16/c7/46/16c7465ce2d263cb203c060b28a13b3528e8a3ee.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3318494016",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825668400,
+    "distribution": {}
   },
   {
     "id": 1796825659740,
@@ -705,7 +751,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/e5/d5/87/e5d5875a12de22001b5e3d6271ba17eb47845ecc.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3288407354",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825659740,
+    "distribution": {}
   },
   {
     "id": 1796825651149,
@@ -735,7 +783,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/e5/99/1f/e5991f769d5b94563b5f7f3570b059964bad52b8.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3301277896",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825651149,
+    "distribution": {}
   },
   {
     "id": 1796825643919,
@@ -764,7 +814,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/81/64/32/816432fc697c1622ffd6beb52a97daea54b71e70.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3317861475",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825643919,
+    "distribution": {}
   },
   {
     "id": 1796825634022,
@@ -794,7 +846,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/6d/69/99/6d6999548cc7ae17471b502a63e3d2d298ceb830.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3230318103",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825634022,
+    "distribution": {}
   },
   {
     "id": 1796825624156,
@@ -823,7 +877,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/dc/5f/e7/dc5fe775e2d589908a6f546575ebcd1692d665cf.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3276701928",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825624156,
+    "distribution": {}
   },
   {
     "id": 1796825615741,
@@ -853,7 +909,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/58/dd/85/58dd854c57753f9320c81133f3657169887febfc.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3322977038",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825615741,
+    "distribution": {}
   },
   {
     "id": 1796825592722,
@@ -884,7 +942,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/9f/0d/f0/9f0df048c8aaaa84c50d72f2eb88deb7c9c20d43.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/utilitaires/3276702261",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825592722,
+    "distribution": {}
   },
   {
     "id": 1796825584451,
@@ -914,7 +974,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/54/bf/19/54bf1929914aa222b55c68def4573aaef2169967.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3213124937",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825584451,
+    "distribution": {}
   },
   {
     "id": 1796825574438,
@@ -944,7 +1006,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/23/7e/c5/237ec56324b1e2d24faac08bc5be399b7314b62c.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3289671668",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825574438,
+    "distribution": {}
   },
   {
     "id": 1796825562636,
@@ -972,7 +1036,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/69/0c/c8/690cc8aad2e9466ec5e47db3801602896011a7d1.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3117408349",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825562636,
+    "distribution": {}
   },
   {
     "id": 1796825550471,
@@ -1003,7 +1069,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/5d/b8/40/5db8400106b5a34d03dc8f9ac7389b761e0adb28.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3322397030",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825550471,
+    "distribution": {}
   },
   {
     "id": 1796825542296,
@@ -1034,7 +1102,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/79/65/32/7965324d4543a18689aa363f42e5903a63b658e6.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3213122194",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825542296,
+    "distribution": {}
   },
   {
     "id": 1796825534017,
@@ -1067,7 +1137,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/13/56/64/135664c41b71f47108f6ac38b448f47ecb550bb3.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3306628111",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825534017,
+    "distribution": {}
   },
   {
     "id": 1796825524024,
@@ -1098,7 +1170,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/e4/6b/2f/e46b2f99f7f18335da737ec048193b1141bd02e6.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3301295604",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825524024,
+    "distribution": {}
   },
   {
     "id": 1796825512335,
@@ -1127,7 +1201,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/2e/2b/e8/2e2be8d635cd56d491b717385b8f4cef517cd246.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3213125109",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825512335,
+    "distribution": {}
   },
   {
     "id": 1796825502788,
@@ -1157,7 +1233,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/c3/aa/3a/c3aa3af9198540da4f6eb7704a714c542839bd34.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3274351464",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825502788,
+    "distribution": {}
   },
   {
     "id": 1796825461698,
@@ -1187,7 +1265,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/24/df/9d/24df9da2559a8eaca9122fae6a926696cb0a44bb.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3289668226",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825461698,
+    "distribution": {}
   },
   {
     "id": 1796825452286,
@@ -1217,7 +1297,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/74/69/2c/74692c0a49e792d1a708bcf854e3e91f73377004.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3317868971",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825452286,
+    "distribution": {}
   },
   {
     "id": 1796825443776,
@@ -1247,7 +1329,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/d0/b6/c1/d0b6c10e1eb83b9b28b5671001d0353d4eab129a.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3213123772",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825443776,
+    "distribution": {}
   },
   {
     "id": 1796825434336,
@@ -1277,7 +1361,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/17/71/65/1771651c5948dcaa95c6dac14b2b21ee44b4be32.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3213123992",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825434336,
+    "distribution": {}
   },
   {
     "id": 1796825424288,
@@ -1308,7 +1394,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/02/a4/0e/02a40ea1dddc6fc5c131f926c76641e60107c6c8.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3261892773",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825424288,
+    "distribution": {}
   },
   {
     "id": 1796825416284,
@@ -1338,7 +1426,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/b5/3d/12/b53d12208931fe1de235ac598241c362e75e226f.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3301275999",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825416284,
+    "distribution": {}
   },
   {
     "id": 1796825404396,
@@ -1369,7 +1459,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/d2/a2/dc/d2a2dcaf4b009ea603a989e1382e16da8167fb38.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3281601656",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825404396,
+    "distribution": {}
   },
   {
     "id": 1796825383335,
@@ -1399,7 +1491,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/c6/51/14/c6511456f0a931a67b67aae2ce35710a05282c25.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3243737946",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825383335,
+    "distribution": {}
   },
   {
     "id": 1796825357391,
@@ -1428,7 +1522,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/16/11/b6/1611b695660a57a93623ba7959bea10731169755.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3230366450",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825357391,
+    "distribution": {}
   },
   {
     "id": 1796825347784,
@@ -1459,7 +1555,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/1e/24/b5/1e24b5cf1e9ab53747493c6b79d7f5b010cfd1d2.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3279736655",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825347784,
+    "distribution": {}
   },
   {
     "id": 1796825337247,
@@ -1492,7 +1590,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/45/b3/bc/45b3bcef21666cfd505ebee4d955f49e60bb3cb0.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3181849309",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825337247,
+    "distribution": {}
   },
   {
     "id": 1796825327808,
@@ -1522,7 +1622,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/b8/ee/1b/b8ee1b1dd6ed6f6887689934fe7b861aa0812602.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3289669272",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825327808,
+    "distribution": {}
   },
   {
     "id": 1796825261111,
@@ -1552,7 +1654,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/13/24/75/132475f39857578cce83c43acaf019ef515e663e.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3306629418",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825261111,
+    "distribution": {}
   },
   {
     "id": 1796825244818,
@@ -1582,7 +1686,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/85/09/3f/85093fce31d6101c3345a4503b9dfe9058efd260.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3306632078",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825244818,
+    "distribution": {}
   },
   {
     "id": 1796825235841,
@@ -1615,7 +1721,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/98/61/7c/98617cbad74a4dd5e635369b5cb3045af31f7530.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3306633235",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825235841,
+    "distribution": {}
   },
   {
     "id": 1796825213769,
@@ -1643,7 +1751,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/0a/a1/bb/0aa1bbf8f1e61e4c5f041fd37a7e5dec7705f29d.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3128309959",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825213769,
+    "distribution": {}
   },
   {
     "id": 1796825203704,
@@ -1671,7 +1781,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/7b/c9/3f/7bc93f4d55ba958eaac2c7c8a42768ce2b8df740.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3106103350",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825203704,
+    "distribution": {}
   },
   {
     "id": 1796825194225,
@@ -1703,7 +1815,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/3e/2f/06/3e2f06c148cf87d48a472cbfc14487f7c19cddd8.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3158537564",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825194225,
+    "distribution": {}
   },
   {
     "id": 1796825183937,
@@ -1736,7 +1850,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/5e/72/07/5e7207cbe10140f13531d3d7101ccadd56529985.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3303786369",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825183937,
+    "distribution": {}
   },
   {
     "id": 1796825168596,
@@ -1768,6 +1884,8 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/0c/7e/77/0c7e77e7547c9a5b2aaf0cd86490d4460d20a96b.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3302515734",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796825168596,
+    "distribution": {}
   }
 ]
