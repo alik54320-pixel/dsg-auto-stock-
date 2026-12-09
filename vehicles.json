@@ -58,7 +58,10 @@
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3324773111",
     "sold": false,
     "addedAt": 1796825826683,
-    "distribution": {}
+    "distribution": {
+      "largus": "prepared",
+      "largusAt": "2026-12-09T14:28:34.817Z"
+    }
   },
   {
     "id": 1796825820589,
