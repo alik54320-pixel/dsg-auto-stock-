@@ -26,7 +26,9 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/19/3a/79/193a792ba5c3fad13297842ff9dd1e0bf4a7ba53.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3327015980",
-    "sold": false
+    "sold": false,
+    "addedAt": 1796914222097,
+    "distribution": {}
   },
   {
     "id": 1796825834208,
