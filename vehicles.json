@@ -591,7 +591,7 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/ef/89/88/ef898808afe01ad29e9985f3aaed15a4bf95b0c2.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3306633481",
-    "sold": false,
+    "sold": true,
     "addedAt": 1796825706859,
     "distribution": {}
   },
