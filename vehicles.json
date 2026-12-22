@@ -1463,7 +1463,7 @@
       "https://img.leboncoin.fr/api/v1/lbcpb1/images/d2/a2/dc/d2a2dcaf4b009ea603a989e1382e16da8167fb38.jpg?rule=ad-large"
     ],
     "leboncoinUrl": "https://www.leboncoin.fr/ad/voitures/3281601656",
-    "sold": false,
+    "sold": true,
     "addedAt": 1796825404396,
     "distribution": {}
   },
